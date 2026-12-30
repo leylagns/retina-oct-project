@@ -1,0 +1,9 @@
+best,other,best_right_other_wrong,best_wrong_other_right,p_value,significant_0_05
+ensemble_top3,vit_small,40,23,0.04295654552438921,True
+ensemble_top3,swin_tiny,43,26,0.05328936381651365,False
+ensemble_top3,convnext_tiny,27,17,0.17417114727072658,False
+ensemble_top3,densenet121,46,41,0.6682849967188083,False
+ensemble_top3,efficientnet_b3,73,30,2.717641312570182e-05,True
+ensemble_top3,mobilenetv3,76,33,4.655578894552281e-05,True
+ensemble_top3,resnet50,70,30,7.85013964559367e-05,True
+ensemble_top3,efficientnet_b0,107,33,2.59316019986872e-10,True

@@ -1,0 +1,32 @@
+# Sanal ortam ve önbellek
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Veri seti (python download_data.py ile indirilir) ve deneme görüntüleri
+data/
+test_images/
+
+# Eğitim çıktıları: yalnızca metrik tabloları ve grafikler depoda
+outputs/*
+!outputs/metrics/
+outputs_*/
+*.pth
+*.npy
+*.npz
+*.log
+
+# Gizli bilgiler
+.env
+.env.*
+*.pem
+*.key
+
+# Sunum ve geçici Office dosyaları
+*.pptx
+~$*
+
+# Yerel araç ayarları
+.claude/
+.vscode/
